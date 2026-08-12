@@ -11,9 +11,6 @@ export default function ExternalDirectoryPage() {
     <div className="space-y-4">
       <div>
         <h1 className="text-2xl font-semibold text-slate-900">External Directory</h1>
-        <p className="mt-1 text-sm text-slate-500">
-          Live contact data pulled from the JSONPlaceholder public API — demonstrates the external integration.
-        </p>
       </div>
 
       {directoryQuery.isError ? (
